@@ -1,5 +1,5 @@
 {
-    "version": "0.21.1",
+    "version": "0.22.0",
     "description": "Open-source photo library and raw developer that runs locally: cataloguing, non-destructive develop tools and batch export",
     "homepage": "https://github.com/storytold/lightcraft",
     "license": "MIT OR Apache-2.0",
@@ -13,8 +13,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-windows-x64-portable.zip",
-            "hash": "c2f195a4611bd7a314675c090b71e46e14001a232ba825edd5b6ea0ea7f616da",
+            "url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-windows-x64-portable.zip",
+            "hash": "7be5bb8028fc79345483e0312a9c9114e62a211e505d4b59bf09474a61032f19",
             "installer": {
                 "script": [
                     "$stage = \"$dir\\lightcraft-$version-windows-x64-portable\"",
@@ -24,8 +24,8 @@
             }
         },
         "arm64": {
-            "url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-windows-arm64-portable.zip",
-            "hash": "ba7af25ccb555f72747c5b52c57518e57c45e846de19267a3633acabc8d5976f",
+            "url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-windows-arm64-portable.zip",
+            "hash": "4da0eb4bd14138caa113fc3337b3740f5a6c7ed01afdcd7c4f2a69ac9595b0fc",
             "installer": {
                 "script": [
                     "$stage = \"$dir\\lightcraft-$version-windows-arm64-portable\"",
