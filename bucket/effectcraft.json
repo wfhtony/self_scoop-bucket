@@ -1,5 +1,5 @@
 {
-    "version": "0.25.1",
+    "version": "0.26.0",
     "description": "Open-source motion graphics and visual effects built in pure Rust: compositions, keyframes, tracking and rotoscoping",
     "homepage": "https://github.com/storytold/effectcraft",
     "license": "MIT OR Apache-2.0",
@@ -13,8 +13,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-windows-x64-portable.zip",
-            "hash": "5bd2918c107962d741cabe8501886c73cb9757d1539d239e4293513edce63bae",
+            "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-x64-portable.zip",
+            "hash": "f644a1b66f91051e338f01370fb05932f6115dbfefb197f82d8fa6afa5bea20d",
             "installer": {
                 "script": [
                     "$stage = \"$dir\\effectcraft-$version-windows-x64-portable\"",
@@ -24,8 +24,8 @@
             }
         },
         "arm64": {
-            "url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-windows-arm64-portable.zip",
-            "hash": "4fa072e036cde63cc343dc292ccfafc75b29e2007914d4b8dcc23032f0424e9f",
+            "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-arm64-portable.zip",
+            "hash": "16518d05ecd741c55ff09460e1837c660609457135b989b7a4abf98db1e7498c",
             "installer": {
                 "script": [
                     "$stage = \"$dir\\effectcraft-$version-windows-arm64-portable\"",
