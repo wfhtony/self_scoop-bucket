@@ -1,5 +1,5 @@
 {
-    "version": "0.24.1",
+    "version": "0.25.0",
     "description": "Open-source vector illustration rebuilt in pure Rust: pen and booleans, live blends and effects, gradient mesh, perspective grids and image tracing",
     "homepage": "https://github.com/storytold/vectorcraft",
     "license": "MIT OR Apache-2.0",
@@ -13,8 +13,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-windows-x64-portable.zip",
-            "hash": "589d1c9c7090a05a033462af04042ee0a9dd3a188d7440a9f965799d2d66161d",
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-windows-x64-portable.zip",
+            "hash": "66fbad02ecac0d13fa03b3ba07cd48e9054b6a56ad852a1b778585f5558ce353",
             "installer": {
                 "script": [
                     "$stage = \"$dir\\vectorcraft-$version-windows-x64-portable\"",
@@ -24,8 +24,8 @@
             }
         },
         "arm64": {
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-windows-arm64-portable.zip",
-            "hash": "885df2b888c3d670c6b0a785813039f9d0426eea00ed750da7ec4cbb0bf8d612",
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-windows-arm64-portable.zip",
+            "hash": "9b706c6a61bf618184bb19e874c9b79304958e30778b5feeb3a46739c958cc34",
             "installer": {
                 "script": [
                     "$stage = \"$dir\\vectorcraft-$version-windows-arm64-portable\"",
