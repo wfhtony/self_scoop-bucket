@@ -1,5 +1,5 @@
 {
-    "version": "0.21.0",
+    "version": "0.21.1",
     "description": "Open-source video editor rebuilt in pure Rust: multi-track timeline, Lumetri-style colour, scopes, loudness metering and AAF/OTIO interchange",
     "homepage": "https://github.com/storytold/filmcraft",
     "license": "MIT OR Apache-2.0",
@@ -13,8 +13,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-windows-x64-portable.zip",
-            "hash": "59aa7c7f8e4ad2bb14ce58622b4d22d7ed0142172c5597a6a3f81f6eb20862da",
+            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-windows-x64-portable.zip",
+            "hash": "f30e9b77f48a443ad7a226b2a61e7eae12cb72a7cfa242213a768f46f6a14890",
             "installer": {
                 "script": [
                     "$stage = \"$dir\\filmcraft-$version-windows-x64-portable\"",
@@ -24,8 +24,8 @@
             }
         },
         "arm64": {
-            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-windows-arm64-portable.zip",
-            "hash": "07317c0ea859993c3210efe5cd45de208f0511cb40505183d1d66bddf9b642c2",
+            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-windows-arm64-portable.zip",
+            "hash": "2b9a8466bf4b1710b3a3729a2426036050f550fac41f2a0481790a37a314484d",
             "installer": {
                 "script": [
                     "$stage = \"$dir\\filmcraft-$version-windows-arm64-portable\"",
