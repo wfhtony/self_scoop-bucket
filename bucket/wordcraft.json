@@ -1,5 +1,5 @@
 {
-    "version": "0.21.0",
+    "version": "0.22.0",
     "description": "Open-source word processing rebuilt in pure Rust: ribbon interface, styles gallery, navigation pane and threaded documents",
     "homepage": "https://github.com/storytold/wordcraft",
     "license": "MIT OR Apache-2.0",
@@ -12,8 +12,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-windows-x64-portable.zip",
-            "hash": "84a967c288c661a6ed08575501e33608cc975da788725a1a3fce170a714b66e0",
+            "url": "https://github.com/storytold/wordcraft/releases/download/v0.22.0/wordcraft-0.22.0-windows-x64-portable.zip",
+            "hash": "a1776c0ae0f90b652f9a9d2c1a8c25badd793ba0bc1ca4f2f2d63b35755451c6",
             "installer": {
                 "script": [
                     "$stage = \"$dir\\wordcraft-$version-windows-x64-portable\"",
@@ -23,8 +23,8 @@
             }
         },
         "arm64": {
-            "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-windows-arm64-portable.zip",
-            "hash": "e1266bb4ba3bc5060a4b6549864ecbd7f756ee950c4ff51b5bc042d8daa26ff7",
+            "url": "https://github.com/storytold/wordcraft/releases/download/v0.22.0/wordcraft-0.22.0-windows-arm64-portable.zip",
+            "hash": "7d6df8417a06d3540eea6ebd4c4ba3a091d9095cf8c2f5b9a8160c0156f0b037",
             "installer": {
                 "script": [
                     "$stage = \"$dir\\wordcraft-$version-windows-arm64-portable\"",
